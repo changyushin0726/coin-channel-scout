@@ -1,0 +1,32 @@
+﻿{
+  "keywords": [
+    "코인 선물"
+  ],
+  "http": {
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
+    "delayMs": 700,
+    "timeoutSec": 45
+  },
+  "youtube": {
+    "enabled": true,
+    "apiKey": "",
+    "maxPages": 3,
+    "maxResultsPerPage": 50,
+    "regionCode": "KR",
+    "fallbackToBing": true
+  },
+  "telegram": {
+    "enabled": true,
+    "maxSearchPages": 3,
+    "verifyCandidates": true
+  },
+  "naverBlog": {
+    "enabled": true,
+    "clientId": "",
+    "clientSecret": "",
+    "maxPages": 5,
+    "display": 100,
+    "sort": "sim",
+    "fallbackToWebSearch": true
+  }
+}
